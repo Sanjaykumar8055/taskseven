@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      h6    {
+        color: tomato;
+        font-size: larger;
+        text-transform: capitalize;
+      }
+      #head {
+        color: teal;
+        font-size: larger;
+        font-weight: 900;
+      }
+      .cls {
+        font-size: larger;
+        font-weight: bolder;
+        color: blue;
+      }
+      input[type="text"] {
+        height: 20px;
+        width: 200px;
+      }
+      .parent > div {
+        height: 100px;
+        width: 100px;
+        background-color: turquoise;
+      }
+      .decendant div {
+        height: 100px;
+        width: 200px;
+        background-color: rgb(12, 42, 39);
+        color: aliceblue;
+      }
+      .adject+p{
+        color: rgb(4, 255, 201);
+      }
+      .general ~ p{
+        color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <h6>element selector</h6>
+    <h3 id="head">Id selector</h3>
+    <div class="cls">Calss Selector</div>
+    <input type="text" name="" id="" placeholder="Attribute selector" />
+    <div class="parent">
+      <div>child select</div>
+    </div>
+    <div class="decendant">
+      <div>decendant selector</div>
+    </div>
+    <div class="adject">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur, qui.</p>
+    </div>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Est sed rem ipsa odit, sint ut.</p>
+    <div class="general">
+        <p>general sibling</p>
+    </div>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minus, iste.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Odit, aspernatur quod!</p>
+  </body>
+</html>
